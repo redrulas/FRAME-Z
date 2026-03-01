@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://umiclsosjdrl"]
+
+[ext_resource type="Script" uid="uid://bbi7k2kw0ry11" path="res://zombiespawner.gd" id="1_vfpbh"]
+[ext_resource type="Texture2D" uid="uid://c27xdhwd2jrhh" path="res://ANIMATIONS/Manhole.png" id="2_foul8"]
+
+[node name="zombiespawner" type="Node2D" unique_id=1790214330]
+script = ExtResource("1_vfpbh")
+
+[node name="Timer" type="Timer" parent="." unique_id=1642535222]
+wait_time = 3.0
+autostart = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=70865398]
+position = Vector2(15.5, -22.5)
+scale = Vector2(2.9375, 3.8125)
+texture = ExtResource("2_foul8")
